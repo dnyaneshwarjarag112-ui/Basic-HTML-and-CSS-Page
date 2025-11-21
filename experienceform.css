@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin-left: 1px;
+    margin: 13px ;
+  }
+  .box{
+    background-color: lightpink;
+    min-height: 100px;
+    width: 60%;
+    margin: auto;
+    border: 1px solid gray;
+    
+    
+  }
+  h1{
+     text-align: center;
+  }
+  #fname,#city,#region,#zip{
+    width: 46%;
+    height: 30px;
+  }
+  #email,#phone,#email,#Address{
+    height: 30px;
+    width: 96%;
+  }
+  #country{
+    height: 30px;
+    width: 45%;
+    margin-left: -7px;
+  }
+  #pre{
+    font-family: Arial; font-size: 14px;
+    margin-left: 55%;
+  }
+  #option{
+    margin-left: 28px;
+  }
+  #first{
+    margin-left: 33%;
+  }
+  #check{
+    margin-left: 19%;
+  }

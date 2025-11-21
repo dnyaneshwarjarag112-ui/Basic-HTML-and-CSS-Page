@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    min-height: 300px;
+    border: 1px solid black;
+    margin: auto;
+}
+.header{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+}
+.header h1{
+    color: white;
+    padding: 8px;
+}
+.container .menu{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    margin-top: 5px;
+}
+.menu ul{
+list-style-type: none;
+width: 100%;
+}
+.menu ul li{
+    display: inline-block;
+    padding: 15px;
+}
+.menu ul li{
+
+    color: white;
+    text-decoration: none;
+    padding-top: 20px;
+}
+.menu ul li:hover {
+  background-color: green;
+  color: white;
+  border-radius: 10px;
+  margin-top: 5px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10%;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.container img{
+    width: 100%;
+    height: 300px;
+    margin-top: 5px;
+}
+.content-img img{
+    height: 200px;
+    width: 200px;
+    float: left;
+   margin-top: 25px;
+   margin-left: 20px;
+    
+}
+.paragraph-first{
+    min-height: 100%;
+    width: 70%;
+    margin: 20px;
+   display: inline-block;
+   margin-left: 20px;
+}
+.second-paragraph{
+    min-height: 100%;
+    width: 70%;
+    margin: 20px;
+    margin-left: 20px;
+    float: left;
+    
+}
+.second-img img{
+    height: 200px;
+    width: 200px;
+    margin-top: 25px;
+}
+.footer{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-size: 25px;
+    margin-top: 20px;
+    text-align: center;
+    padding-top: 12px;
+}

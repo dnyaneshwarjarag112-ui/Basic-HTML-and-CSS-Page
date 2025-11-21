@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css"/>
+</head>
+<body>
+    <div class="container">
+        <h2>User Experience Research Form</h2>
+        <form>
+            <!-- Name -->
+            <label for="firstName">Name</label>
+            <div class="name-fields">
+                <input type="text" id="firstName" name="firstName" placeholder="First">
+                <input type="text" id="lastName" name="lastName" placeholder="Last">
+            </div>
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="">
+
+            <!-- Phone -->
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="### ### ####">
+
+            <!-- Address -->
+            <label for="address1">Address</label>
+            <input type="text" id="address1" name="address1" placeholder="Street Address">
+            <input type="text" id="address2" name="address2" placeholder="Street Address Line 2">
+
+            <div class="city-region">
+                <input type="text" id="city" name="city" placeholder="City">
+                <input type="text" id="region" name="region" placeholder="Region">
+            </div>
+
+            <div class="zip-country">
+                <input type="text" id="zip" name="zip" placeholder="Postal / Zip Code">
+                <select id="country" name="country">
+                    <option value="Romania" selected>Romania</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    <option value="India">India</option>
+                    <!-- Add more countries as needed -->
+                </select>
+            </div>
+
+            <!-- Questions -->
+            <div class="questions">
+                <div class="question">
+                    <label>I enjoy using the product</label>
+                    <div class="ratings">
+                        <label>Very Good<br><input type="radio" name="q1" value="Very Good"></label>
+                        <label>Good<br><input type="radio" name="q1" value="Good"></label>
+                        <label>Fair<br><input type="radio" name="q1" value="Fair"></label>
+                        <label>Poor<br><input type="radio" name="q1" value="Poor"></label>
+                        <label>Very Poor<br><input type="radio" name="q1" value="Very Poor"></label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label>The product is intuitive and easy-to-use</label>
+                    <div class="ratings">
+                        <label>Very Good<br><input type="radio" name="q2" value="Very Good"></label>
+                        <label>Good<br><input type="radio" name="q2" value="Good"></label>
+                        <label>Fair<br><input type="radio" name="q2" value="Fair"></label>
+                        <label>Poor<br><input type="radio" name="q2" value="Poor"></label>
+                        <label>Very Poor<br><input type="radio" name="q2" value="Very Poor"></label>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

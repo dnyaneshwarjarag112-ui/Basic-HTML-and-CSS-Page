@@ -1,0 +1,98 @@
+body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #f7b7b7, #f3a7a7);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100%;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 700px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        input, select {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .name-fields,
+        .city-region,
+        .zip-country {
+            display: flex;
+            gap: 10px;
+        }
+
+        .name-fields input,
+        .city-region input,
+        .zip-country input,
+        .zip-country select {
+            flex: 1;
+        }
+
+        .questions {
+            margin-top: 20px;
+        }
+
+        .question {
+            margin-bottom: 15px;
+        }
+
+        .ratings {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 5px;
+        }
+
+        .ratings label {
+            text-align: center;
+            flex: 1;
+        }
+
+        input[type="radio"] {
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background-color: #ff7b7b;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #ff4c4c;
+        }
